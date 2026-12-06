@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace on 2 Wheels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+  <section id="home" class="hero">
+    <h1>Peace on 2 Wheels</h1>
+    <p>you can log your rides. Know when your service is due. Keep your bike healthy as it kept your mind healthy.</p>
+  </section>
+
+
+
+
+  <section id="checklist" class="section">
+    <h2>Maintenance checklist</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Task</th><th>How often</th><th>Why so?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Chain lubrication</td><td>Every 300 km</td><td>Reduces wear and keps rides smooth</td></tr>
+          <tr><td>Tyre pressure check</td><td>Every week</td><td>Better grip, mileage and safety</td></tr>
+          <tr><td>Brake check</td><td>Every 2 weeks</td><td>Worn pads reduce stopping power</td></tr>
+          <tr><td>Engine oil change</td><td>Every 3,000 km</td><td>Protects the engine from friction</td></tr>
+          <tr><td>Air filter cleaning</td><td>Every 3,000 km</td><td>Clean air keeps the engine efficient</td></tr>
+          <tr><td>Lights and horn</td><td>Every month</td><td>Keeps you visible and safe</td></tr>
+          <tr><td>Full service</td><td>Every 1,000 to 3,000 km</td><td>Catches small problems early</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <section id="tracker" class="section">
+    <h2>Ride tracker</h2>
+
+    <div class="stats">
+      <div class="card"><span id="totalKm">0</span><p>Total distance (km)</p></div>
+      <div class="card"><span id="rideCount">0</span><p>Rides logged</p></div>
+    </div>
+
+    <div class="box">
+      <h3>Add a ride</h3>
+      <label for="rideKm">Distance (km)</label>
+      <input type="number" id="rideKm" min="0" step="0.1">
+      <button id="addRideBtn" class="btn dark">Add ride</button>
+      <p id="rideError" class="error"></p>
+    </div>
+  </section>
+
+
+
+
+  <section id="calculator" class="section">
+    <h2>Mileage calculator</h2>
+    <div class="box">
+      <label for="calcKm">Distance travelled (km)</label>
+      <input type="number" id="calcKm" min="0" step="0.1">
+      <label for="calcFuel">Petrol used (litres)</label>
+      <input type="number" id="calcFuel" min="0" step="0.01">
+      <button id="calcBtn" class="btn dark">Calculate</button>
+      <p id="calcResult" class="result"></p>
+    </div>
+  </section>
+
+
+
+
+  
+  <section id="about" class="section">
+    <h2>About the website</h2>
+    <p>
+      Peace on 2 Wheels is a simple tool for bike enthusiasts who want to keep their bike healthy
+      and their journeys organized. Log your rides, see your total distance, get reminded
+      when service is due, and check your mileage, all in one place.
+      Inspired by the love Adi has for bikes.
+    </p>
+    <ul>
+      <li>Follow a maintenance checklist for your bike</li>
+      <li>Track every ride and your total distance</li>
+      <li>Get a reminder when service is due</li>
+      <li>Calculate your bike's mileage in km per litre</li>
+    </ul>
+
+    <h3>Made by</h3>
+    <div class="team">
+      <p>Aditya, Ishan, Vishnu and Suryansh</p>
+   
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Peace on 2 Wheels. Made by Aditya, Ishan, Vishnu and Suryansh.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
